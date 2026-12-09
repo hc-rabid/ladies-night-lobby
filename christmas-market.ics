@@ -3,6 +3,17 @@ VERSION:2.0
 PRODID:-//Lobby Hamilton//Christmas Market//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
+UID:holiday-party-20261220@lobbyhamilton
+DTSTAMP:20261209T000000Z
+DTSTART:20261221T000000Z
+DTEND:20261221T050000Z
+SUMMARY:Lobby Holiday Party & Christmas Market
+LOCATION:Lobby Hamilton\, 151 James Street South\, Hamilton\, ON
+DESCRIPTION:An evening of holiday cheer\, cocktails & local makers.\n
+ Enjoy a welcome drink and meet local vendors.\n
+ Join DJ Gigi for dancing & networking.
+END:VEVENT
+BEGIN:VEVENT
 UID:christmas-market-20261221@lobbyhamilton
 DTSTAMP:20261209T000000Z
 DTSTART:20261221T210000Z
