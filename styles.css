@@ -1626,6 +1626,46 @@ body.christmas-page .bottom-banner:hover {
         border-top: 1px solid rgba(38, 40, 36, 0.2);
         border-left: 0;
     }
+
+    body.christmas-page .inclusions {
+        margin-top: 1.5rem;
+        padding-bottom: 0;
+        border-bottom: 0;
+    }
+
+    body.christmas-page .inclusions-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.25rem 1rem;
+    }
+
+    body.christmas-page .inclusion-item {
+        min-height: 0;
+        padding: 0;
+        border: 0;
+        text-align: left;
+    }
+
+    body.christmas-page .inclusion-item .icon {
+        margin-bottom: 0.4rem;
+        font-size: 1.5rem;
+        line-height: 1.25;
+    }
+
+    body.christmas-page .inclusion-item:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    body.christmas-page .inclusion-item:last-child:nth-child(odd) .icon {
+        margin: 0;
+    }
+
+    body.christmas-page .christmas-market-note {
+        margin-top: 1.5rem;
+        padding-top: 1.5rem;
+    }
 }
 
 @media (max-width: 480px) {
@@ -1643,14 +1683,6 @@ body.christmas-page .bottom-banner:hover {
 
     body.christmas-page .christmas-subtitle {
         font-size: 0.88rem;
-    }
-
-    body.christmas-page .inclusions-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    body.christmas-page .inclusion-item {
-        min-height: 116px;
     }
 
     body.christmas-page .christmas-market-note > p {
