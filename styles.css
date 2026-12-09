@@ -1528,6 +1528,14 @@ body.christmas-page .christmas-rsvp-section h2 {
     font-style: normal;
 }
 
+body.christmas-page .rsvp-calendar .calendar-btn {
+    display: inline-block;
+    background: #fffaf0;
+    color: var(--holiday-pine);
+    border: 1px solid #fffaf0;
+    margin: 0;
+}
+
 body.christmas-page .christmas-rsvp-section .rsvp-subtitle {
     margin-bottom: 1rem;
     color: rgba(255, 250, 240, 0.82);

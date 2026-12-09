@@ -28,8 +28,7 @@
             heading.textContent = "You're confirmed!";
             const subtitle = section.querySelector('.rsvp-subtitle');
             subtitle.textContent = `Number attending: ${attending}.`;
-            const calendarLink = document.querySelector('.market-calendar').cloneNode(true);
-            subtitle.after(calendarLink);
+            section.querySelector('.rsvp-calendar').hidden = false;
             heading.tabIndex = -1;
             heading.focus();
             heading.scrollIntoView({ block: 'center' });
