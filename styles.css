@@ -1247,6 +1247,7 @@ body.christmas-page {
     --holiday-pine: #234238;
     --holiday-cranberry: #a63d3b;
     --holiday-rose: #edb5b7;
+    isolation: isolate;
     padding-bottom: 5rem;
     color: var(--holiday-ink);
     background-color: var(--holiday-paper);
@@ -1261,33 +1262,31 @@ body.christmas-page {
 body.christmas-page::before,
 body.christmas-page::after {
     position: fixed;
-    z-index: 2;
+    z-index: 0;
     inset: 0;
     content: "";
     pointer-events: none;
+    background-image: url("snowflakes.svg");
     background-repeat: repeat;
-    will-change: background-position;
+    background-size: auto var(--snow-cycle);
+    animation: christmas-snowfall var(--fall-time) linear infinite;
 }
 
 body.christmas-page::before {
-    opacity: 0.34;
-    background-image:
-        radial-gradient(circle, rgba(255, 255, 255, 0.95) 0 1px, transparent 1.8px),
-        radial-gradient(circle, rgba(72, 92, 83, 0.36) 0 1px, transparent 1.8px),
-        radial-gradient(circle, rgba(255, 255, 255, 0.82) 0 1.4px, transparent 2px);
-    background-size: 170px 210px, 240px 270px, 310px 340px;
-    background-position: 0 0, 60px 40px, 130px 100px;
-    animation: christmas-snowfall 34s linear infinite;
+    --snow-cycle: 280px;
+    --fall-time: 9s;
+    --start-x: 0px;
+    --drift: 12px;
+    opacity: 0.48;
 }
 
 body.christmas-page::after {
-    opacity: 0.22;
-    background-image:
-        radial-gradient(circle, rgba(255, 255, 255, 0.95) 0 1.5px, transparent 2.2px),
-        radial-gradient(circle, rgba(72, 92, 83, 0.28) 0 1px, transparent 1.8px);
-    background-size: 290px 320px, 360px 390px;
-    background-position: 100px 60px, 20px 160px;
-    animation: christmas-snowfall 52s linear infinite reverse;
+    --snow-cycle: 210px;
+    --fall-time: 13s;
+    --start-x: 56px;
+    --drift: -9px;
+    opacity: 0.3;
+    animation-delay: -5s;
 }
 
 body.christmas-page > .container,
@@ -1297,12 +1296,9 @@ body.christmas-page > footer {
 }
 
 @keyframes christmas-snowfall {
-    from {
-        background-position: 0 0, 60px 40px, 130px 100px;
-    }
-    to {
-        background-position: 80px 100vh, -40px calc(100vh + 40px), 210px calc(100vh + 100px);
-    }
+    from { background-position: var(--start-x) 0; }
+    50% { background-position: calc(var(--start-x) + var(--drift)) calc(var(--snow-cycle) / 2); }
+    to { background-position: var(--start-x) var(--snow-cycle); }
 }
 
 body.christmas-page .logo {
@@ -1331,7 +1327,7 @@ body.christmas-page .christmas-rsvp-section {
 
 body.christmas-page .christmas-event-section {
     padding: 3.5rem 4rem;
-    background: rgba(249, 247, 241, 0.91);
+    background: #f9f7f1;
 }
 
 body.christmas-page .event-details {

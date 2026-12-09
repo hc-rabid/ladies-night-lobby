@@ -20,7 +20,7 @@ Rename the spreadsheet **Lobby Christmas RSVP** if it does not already have that
 ## Connect and Test the Pages
 
 1. In `vip-rsvp.js`, replace `PASTE_DEPLOYED_WEB_APP_URL_HERE` with the deployed `/exec` URL.
-2. Publish `index.html`, `vip.html`, `styles.css`, `script.js`, `vip-rsvp.js`, and `logo.png`. The Apps Script source is pasted into Apps Script; it does not need to be hosted with the site.
+2. Publish `index.html`, `vip.html`, `styles.css`, `script.js`, `vip-rsvp.js`, `logo.png`, and `snowflakes.svg`. The Apps Script source is pasted into Apps Script; it does not need to be hosted with the site.
 3. Submit one test RSVP from `index.html` and confirm it appears in **General RSVPs**.
 4. Submit one test RSVP from `vip.html` and confirm it appears in **VIP RSVPs**.
 
