@@ -11,7 +11,7 @@ Rename the spreadsheet **Lobby Christmas RSVP** if it does not already have that
 
 ## Deploy the Apps Script
 
-For an existing deployment: update its source from `google-apps-script.js`, then choose **Deploy > Manage deployments > Edit > New version > Deploy**. Authorize the new **Send email as you** permission for MailApp when prompted. Keep the existing web app URL. The next RSVP adds the **Instagram Handle** column automatically. Emails are sent by the deployment owner's account after the RSVP is saved; if the email quota is exhausted the reservation still counts.
+For an existing deployment: replace its source with `google-apps-script.js`, then choose **Deploy > Manage deployments > Edit > New version > Deploy**. Keep the existing web app URL. The next RSVP adds the **Instagram Handle** column automatically. The script saves RSVPs without sending email. After a successful RSVP, the invitation shows its Add to calendar button.
 
 1. Open the spreadsheet and choose **Extensions > Apps Script**.
 2. Replace the editor contents with the full contents of `google-apps-script.js`, then save.

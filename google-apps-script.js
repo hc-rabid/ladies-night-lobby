@@ -56,39 +56,11 @@ function doPost(e) {
     setCell_(row, headers, 'eventtype', safeCellValue_(eventType));
     sheet.appendRow(row);
 
-    try {
-      sendConfirmation_(email, eventType, guests);
-    } catch (mailError) {
-      console.error(mailError);
-      return createResponse_(true, requestId, 'Your spot is saved, but we could not send your confirmation email. No need to RSVP again.');
-    }
-    return createResponse_(true, requestId, 'Your spot is saved. Check your inbox for the party details.');
+    return createResponse_(true, requestId, 'Your spot is saved.');
   } catch (error) {
     console.error(error);
     return createResponse_(false, requestId, error.message || 'We could not save your RSVP. Please try again.');
   }
-}
-
-function sendConfirmation_(email, eventType, guests) {
-  const vip = eventType === 'VIP RSVP';
-  const start = vip ? '7:00 PM' : '8:00 PM';
-  const inclusions = vip
-    ? 'A welcome drink, the first two cocktails for you and a guest, one shared appetizer, one entree for you and a guest, and one shared dessert.'
-    : 'A welcome drink, canapés and your first two cocktails.';
-  MailApp.sendEmail({
-    to: email,
-    name: 'Lobby Hamilton',
-    subject: "You're confirmed: Lobby Holiday Party & Christmas Market",
-    body: [
-      "You're confirmed for the Lobby Holiday Party & Christmas Market!",
-      `${eventType} | Number attending: ${guests}`,
-      `December 20, 2026 | ${start} until late (Hamilton local time)`,
-      'Lobby Hamilton, 151 James Street South, Hamilton, ON',
-      '', 'Your experience includes:', inclusions,
-      'Meet local vendors, enjoy DJ Gigi, and join us for dancing and networking.',
-      '', 'The indoor Christmas Market continues December 21-24, 4 PM to 11 PM nightly at Lobby Hamilton.'
-    ].join('\n')
-  });
 }
 
 function ensureHeaders_(sheet) {

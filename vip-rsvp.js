@@ -26,7 +26,10 @@
             form.reset();
             form.hidden = true;
             heading.textContent = "You're confirmed!";
-            section.querySelector('.rsvp-subtitle').textContent = `Number attending: ${attending}. ${result.message || "You're on Lobby's guest list."}`;
+            const subtitle = section.querySelector('.rsvp-subtitle');
+            subtitle.textContent = `Number attending: ${attending}.`;
+            const calendarLink = document.querySelector('.market-calendar').cloneNode(true);
+            subtitle.after(calendarLink);
             heading.tabIndex = -1;
             heading.focus();
             heading.scrollIntoView({ block: 'center' });
