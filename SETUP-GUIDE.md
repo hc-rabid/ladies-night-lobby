@@ -1,6 +1,8 @@
 # Quick Setup Guide
 
-Follow these steps to get your Ladies Night RSVP website up and running:
+> **Current event setup:** The public Christmas invitation is `index.html`; the VIP invitation is `vip.html`. Both write to the spreadsheet **Lobby Christmas RSVP**, using the **General RSVPs** and **VIP RSVPs** tabs respectively. Follow [CHRISTMAS-RSVP-SETUP.md](CHRISTMAS-RSVP-SETUP.md) for the current Apps Script deployment and website configuration steps. The historical Ladies Night instructions below are no longer applicable.
+
+The remaining steps below describe the retired Ladies Night RSVP pages and should not be used for the Christmas event.
 
 ## Step 1: Google Sheets Setup (15 minutes)
 

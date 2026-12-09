@@ -1240,3 +1240,378 @@ select option:disabled {
     }
 }
 
+/* Christmas event page */
+body.christmas-page {
+    --holiday-ink: #262824;
+    --holiday-paper: #f3f0e8;
+    --holiday-pine: #234238;
+    --holiday-cranberry: #a63d3b;
+    --holiday-rose: #edb5b7;
+    padding-bottom: 5rem;
+    color: var(--holiday-ink);
+    background-color: var(--holiday-paper);
+    background-image:
+        linear-gradient(rgba(38, 40, 36, 0.46) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(38, 40, 36, 0.46) 1px, transparent 1px),
+        repeating-linear-gradient(0deg, rgba(70, 55, 37, 0.018) 0 1px, transparent 1px 4px);
+    background-size: 31rem 31rem, 31rem 31rem, 100% 4px;
+    background-position: -1px -1px;
+}
+
+body.christmas-page .logo {
+    position: relative;
+    z-index: 1;
+    margin-bottom: 0;
+    padding: 1.5rem 0 0.5rem;
+}
+
+body.christmas-page .logo img {
+    max-width: 92px;
+    filter: brightness(0) saturate(100%);
+}
+
+body.christmas-page .container {
+    max-width: 1040px;
+    padding: 1.25rem 20px 3rem;
+}
+
+body.christmas-page .christmas-event-section,
+body.christmas-page .christmas-rsvp-section {
+    border: 1px solid rgba(38, 40, 36, 0.28);
+    border-radius: 0;
+    box-shadow: 0 12px 35px rgba(38, 40, 36, 0.12);
+}
+
+body.christmas-page .christmas-event-section {
+    padding: 3.5rem 4rem;
+    background: rgba(249, 247, 241, 0.91);
+}
+
+body.christmas-page .event-details {
+    max-width: none;
+    text-align: left;
+}
+
+body.christmas-page .event-details h2 {
+    margin-bottom: 0.8rem;
+    color: var(--holiday-pine);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+}
+
+body.christmas-page .event-details h3 {
+    max-width: 760px;
+    margin-bottom: 1.1rem;
+    color: var(--holiday-ink);
+    font-family: 'Bodoni Moda', 'Playfair Display', serif;
+    font-size: 3.65rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.04;
+}
+
+body.christmas-page .christmas-subtitle {
+    display: inline-block;
+    margin: 0 0 1.8rem;
+    padding: 0.15rem 0.55rem 0.25rem;
+    background: linear-gradient(transparent 46%, rgba(237, 181, 183, 0.78) 46%);
+    color: var(--holiday-ink);
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+body.christmas-page .vip-marker {
+    display: inline-block;
+    margin: -0.8rem 0 1rem;
+    padding: 0.28rem 0.55rem;
+    border: 1px solid rgba(166, 61, 59, 0.55);
+    color: var(--holiday-cranberry);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+body.christmas-page .event-info {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+    margin: 1.4rem 0 0;
+    padding: 1.4rem 0;
+    border-color: rgba(38, 40, 36, 0.35);
+}
+
+body.christmas-page .info-item {
+    align-items: flex-start;
+    padding: 0.25rem 1.25rem;
+    text-align: left;
+}
+
+body.christmas-page .info-item:first-child {
+    padding-left: 0;
+}
+
+body.christmas-page .info-item + .info-item {
+    border-left: 1px solid rgba(38, 40, 36, 0.25);
+}
+
+body.christmas-page .info-item .label {
+    margin-bottom: 0.45rem;
+    color: var(--holiday-cranberry);
+    font-size: 0.72rem;
+    letter-spacing: 0.16em;
+}
+
+body.christmas-page .info-item .value {
+    font-size: 0.98rem;
+    font-weight: 500;
+    line-height: 1.65;
+}
+
+body.christmas-page .inclusions {
+    margin-top: 2rem;
+    padding: 0 0 2rem;
+    border-bottom-color: rgba(38, 40, 36, 0.28);
+}
+
+body.christmas-page .inclusions h4,
+body.christmas-page .christmas-market-note h4 {
+    margin-bottom: 1.1rem;
+    color: var(--holiday-pine);
+    font-family: 'Bodoni Moda', 'Playfair Display', serif;
+    font-size: 1.55rem;
+    font-style: normal;
+    font-weight: 600;
+    text-align: left;
+}
+
+body.christmas-page .inclusions-grid {
+    grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+    gap: 0;
+    max-width: none;
+}
+
+body.christmas-page .inclusion-item {
+    min-height: 132px;
+    padding: 1.1rem 0.9rem;
+    border: 0;
+    border-right: 1px solid rgba(38, 40, 36, 0.2);
+    border-bottom: 1px solid rgba(38, 40, 36, 0.2);
+    border-radius: 0;
+    background: transparent;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+body.christmas-page .inclusion-item:hover {
+    transform: none;
+    background: rgba(237, 181, 183, 0.18);
+    box-shadow: none;
+}
+
+body.christmas-page .inclusion-item .icon {
+    margin-bottom: 0.65rem;
+    color: var(--holiday-cranberry);
+    font-size: 2rem;
+}
+
+body.christmas-page .inclusion-item p {
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+
+body.christmas-page .christmas-market-note {
+    margin: 1.8rem 0 0;
+    padding: 1.6rem 0 0;
+    border: 0;
+    border-top: 1px solid rgba(38, 40, 36, 0.3);
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+body.christmas-page .christmas-market-note h4 {
+    margin-bottom: 0.6rem;
+}
+
+body.christmas-page .christmas-market-note > p {
+    max-width: 780px;
+    margin: 0;
+    color: var(--holiday-ink);
+    font-size: 1rem;
+    line-height: 1.8;
+    text-align: left;
+}
+
+body.christmas-page .market-dates {
+    background: linear-gradient(transparent 48%, rgba(237, 181, 183, 0.85) 48%);
+}
+
+body.christmas-page .christmas-rsvp-section {
+    padding: 2.7rem 2rem;
+    background: var(--holiday-pine);
+    text-align: center;
+}
+
+body.christmas-page .christmas-rsvp-section h2 {
+    margin-bottom: 0.4rem;
+    color: #fffaf0;
+    font-family: 'Bodoni Moda', 'Playfair Display', serif;
+    font-size: 2rem;
+    font-style: normal;
+}
+
+body.christmas-page .christmas-rsvp-section .rsvp-subtitle {
+    margin-bottom: 1rem;
+    color: rgba(255, 250, 240, 0.82);
+}
+
+body.christmas-page .christmas-rsvp-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 1.25rem;
+    max-width: 580px;
+    margin: 1.5rem auto 0;
+    text-align: left;
+}
+
+body.christmas-page .christmas-rsvp-form .form-group {
+    margin-bottom: 1rem;
+}
+
+body.christmas-page .christmas-rsvp-form label {
+    color: #fffaf0;
+}
+
+body.christmas-page .christmas-rsvp-form input {
+    border-color: rgba(255, 250, 240, 0.6);
+    border-radius: 0;
+}
+
+body.christmas-page .christmas-rsvp-form .christmas-rsvp-button,
+body.christmas-page .christmas-rsvp-form .rsvp-status {
+    grid-column: 1 / -1;
+}
+
+body.christmas-page .christmas-rsvp-button {
+    display: block;
+    width: max-content;
+    max-width: 100%;
+    margin: 1.25rem auto 0;
+    padding: 1rem 2.5rem;
+    border: 1px solid #fffaf0;
+    border-radius: 0;
+    background: var(--holiday-cranberry);
+    box-shadow: none;
+    font-size: 0.9rem;
+    letter-spacing: 0.12em;
+    text-decoration: none;
+}
+
+body.christmas-page .christmas-rsvp-button:hover {
+    background: #8e302f;
+    box-shadow: none;
+}
+
+body.christmas-page .christmas-rsvp-button:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
+body.christmas-page .rsvp-status {
+    margin: 1rem 0 0;
+    color: rgba(255, 250, 240, 0.82);
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+body.christmas-page .rsvp-status-error {
+    color: #ffd1ce;
+}
+
+body.christmas-page .rsvp-honeypot,
+body.christmas-page .rsvp-response-frame {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+body.christmas-page footer {
+    color: #46463f;
+}
+
+body.christmas-page .bottom-banner {
+    border-top: 3px solid var(--holiday-cranberry);
+    background: var(--holiday-pine);
+}
+
+body.christmas-page .bottom-banner:hover {
+    background: #192f28;
+}
+
+@media (max-width: 768px) {
+    body.christmas-page .christmas-event-section {
+        padding: 2.6rem 2rem;
+    }
+
+    body.christmas-page .event-details h3 {
+        font-size: 2.8rem;
+    }
+
+    body.christmas-page .event-info {
+        grid-template-columns: 1fr;
+        gap: 0.85rem;
+    }
+
+    body.christmas-page .info-item,
+    body.christmas-page .info-item:first-child {
+        padding: 0.5rem 0;
+    }
+
+    body.christmas-page .info-item + .info-item {
+        border-top: 1px solid rgba(38, 40, 36, 0.2);
+        border-left: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    body.christmas-page .container {
+        padding: 1rem 12px 2.5rem;
+    }
+
+    body.christmas-page .christmas-event-section {
+        padding: 2rem 1.25rem;
+    }
+
+    body.christmas-page .event-details h3 {
+        font-size: 2.2rem;
+    }
+
+    body.christmas-page .christmas-subtitle {
+        font-size: 0.88rem;
+    }
+
+    body.christmas-page .inclusions-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    body.christmas-page .inclusion-item {
+        min-height: 116px;
+    }
+
+    body.christmas-page .christmas-market-note > p {
+        font-size: 0.92rem;
+    }
+
+    body.christmas-page .christmas-rsvp-section {
+        padding: 2rem 1rem;
+    }
+
+    body.christmas-page .christmas-rsvp-form {
+        grid-template-columns: 1fr;
+    }
+}
+
