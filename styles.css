@@ -1539,7 +1539,8 @@ body.christmas-page .christmas-rsvp-form label {
     color: #fffaf0;
 }
 
-body.christmas-page .christmas-rsvp-form input {
+body.christmas-page .christmas-rsvp-form input,
+body.christmas-page .christmas-rsvp-form select {
     border-color: rgba(255, 250, 240, 0.6);
     border-radius: 0;
 }

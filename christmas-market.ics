@@ -45,12 +45,4 @@ DTEND:20261225T040000Z
 SUMMARY:Lobby Christmas Market
 LOCATION:Lobby Hamilton\, 151 James Street South\, Hamilton\, ON
 END:VEVENT
-BEGIN:VEVENT
-UID:christmas-market-20261225@lobbyhamilton
-DTSTAMP:20261209T000000Z
-DTSTART:20261225T210000Z
-DTEND:20261226T040000Z
-SUMMARY:Lobby Christmas Market
-LOCATION:Lobby Hamilton\, 151 James Street South\, Hamilton\, ON
-END:VEVENT
 END:VCALENDAR
