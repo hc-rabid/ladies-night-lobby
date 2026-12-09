@@ -1366,8 +1366,9 @@ body.christmas-page .christmas-subtitle {
 }
 
 body.christmas-page .vip-marker {
-    display: inline-block;
-    vertical-align: middle;
+    display: block;
+    width: fit-content;
+    margin: 0.4rem auto 0;
     padding: 0.28rem 0.55rem;
     border: 1px solid #a27b34;
     background: linear-gradient(110deg, #d6af60, #f6e2aa, #d6af60);
