@@ -1486,6 +1486,14 @@ body.christmas-page .christmas-market-note > p {
     text-align: left;
 }
 
+body.christmas-page .market-calendar {
+    margin: 1rem 0 0;
+    border: 1px solid currentColor;
+    border-radius: 2px;
+    color: var(--holiday-pine);
+    text-decoration: none;
+}
+
 body.christmas-page .market-dates {
     background: linear-gradient(transparent 48%, rgba(237, 181, 183, 0.85) 48%);
 }
