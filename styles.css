@@ -1414,8 +1414,8 @@ body.christmas-page .info-item .value {
 
 body.christmas-page .inclusions {
     margin-top: 2rem;
-    padding: 0 0 2rem;
-    border-bottom-color: rgba(38, 40, 36, 0.28);
+    padding: 0;
+    border-bottom: 0;
 }
 
 body.christmas-page .inclusions h4,
@@ -1430,17 +1430,21 @@ body.christmas-page .christmas-market-note h4 {
 }
 
 body.christmas-page .inclusions-grid {
-    grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
-    gap: 0;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1.5rem;
     max-width: none;
 }
 
+@media (min-width: 769px) {
+    body.christmas-page .inclusions-grid:has(> :nth-child(6)) {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
 body.christmas-page .inclusion-item {
-    min-height: 132px;
-    padding: 1.1rem 0.9rem;
+    padding: 0;
     border: 0;
-    border-right: 1px solid rgba(38, 40, 36, 0.2);
-    border-bottom: 1px solid rgba(38, 40, 36, 0.2);
+    text-align: left;
     border-radius: 0;
     background: transparent;
     transition: color 0.2s ease, background-color 0.2s ease;
@@ -1479,6 +1483,7 @@ body.christmas-page .christmas-market-note h4 {
 
 body.christmas-page .christmas-market-note > p {
     max-width: 780px;
+    text-wrap: pretty;
     margin: 0;
     color: var(--holiday-ink);
     font-size: 1rem;
