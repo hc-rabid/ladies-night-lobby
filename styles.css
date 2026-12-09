@@ -1258,6 +1258,53 @@ body.christmas-page {
     background-position: -1px -1px;
 }
 
+body.christmas-page::before,
+body.christmas-page::after {
+    position: fixed;
+    z-index: 2;
+    inset: 0;
+    content: "";
+    pointer-events: none;
+    background-repeat: repeat;
+    will-change: background-position;
+}
+
+body.christmas-page::before {
+    opacity: 0.34;
+    background-image:
+        radial-gradient(circle, rgba(255, 255, 255, 0.95) 0 1px, transparent 1.8px),
+        radial-gradient(circle, rgba(72, 92, 83, 0.36) 0 1px, transparent 1.8px),
+        radial-gradient(circle, rgba(255, 255, 255, 0.82) 0 1.4px, transparent 2px);
+    background-size: 170px 210px, 240px 270px, 310px 340px;
+    background-position: 0 0, 60px 40px, 130px 100px;
+    animation: christmas-snowfall 34s linear infinite;
+}
+
+body.christmas-page::after {
+    opacity: 0.22;
+    background-image:
+        radial-gradient(circle, rgba(255, 255, 255, 0.95) 0 1.5px, transparent 2.2px),
+        radial-gradient(circle, rgba(72, 92, 83, 0.28) 0 1px, transparent 1.8px);
+    background-size: 290px 320px, 360px 390px;
+    background-position: 100px 60px, 20px 160px;
+    animation: christmas-snowfall 52s linear infinite reverse;
+}
+
+body.christmas-page > .container,
+body.christmas-page > footer {
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes christmas-snowfall {
+    from {
+        background-position: 0 0, 60px 40px, 130px 100px;
+    }
+    to {
+        background-position: 80px 100vh, -40px calc(100vh + 40px), 210px calc(100vh + 100px);
+    }
+}
+
 body.christmas-page .logo {
     position: relative;
     z-index: 1;
@@ -1612,6 +1659,14 @@ body.christmas-page .bottom-banner:hover {
 
     body.christmas-page .christmas-rsvp-form {
         grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body.christmas-page::before,
+    body.christmas-page::after {
+        animation: none;
+        will-change: auto;
     }
 }
 
