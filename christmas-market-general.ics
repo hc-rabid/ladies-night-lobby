@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lobby Hamilton//Christmas Market//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:holiday-party-20261220@lobbyhamilton
+DTSTAMP:20261209T010000Z
+SEQUENCE:1
+DTSTART:20261221T010000Z
+SUMMARY:Lobby Holiday Party & Christmas Market
+LOCATION:Lobby Hamilton\, 151 James Street South\, Hamilton\, ON
+DESCRIPTION:8:00 PM until late.\n
+ An evening of holiday cheer\, cocktails & local makers.\n
+ Enjoy a welcome drink and meet local vendors.\n
+ Join DJ Gigi for dancing & networking.
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-market-20261221@lobbyhamilton
+DTSTAMP:20261209T000000Z
+DTSTART:20261221T210000Z
+DTEND:20261222T040000Z
+SUMMARY:Lobby Christmas Market
+LOCATION:Lobby Hamilton\, 151 James Street South\, Hamilton\, ON
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-market-20261222@lobbyhamilton
+DTSTAMP:20261209T000000Z
+DTSTART:20261222T210000Z
+DTEND:20261223T040000Z
+SUMMARY:Lobby Christmas Market
+LOCATION:Lobby Hamilton\, 151 James Street South\, Hamilton\, ON
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-market-20261223@lobbyhamilton
+DTSTAMP:20261209T000000Z
+DTSTART:20261223T210000Z
+DTEND:20261224T040000Z
+SUMMARY:Lobby Christmas Market
+LOCATION:Lobby Hamilton\, 151 James Street South\, Hamilton\, ON
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-market-20261224@lobbyhamilton
+DTSTAMP:20261209T000000Z
+DTSTART:20261224T210000Z
+DTEND:20261225T040000Z
+SUMMARY:Lobby Christmas Market
+LOCATION:Lobby Hamilton\, 151 James Street South\, Hamilton\, ON
+END:VEVENT
+END:VCALENDAR

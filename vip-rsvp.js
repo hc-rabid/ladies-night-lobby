@@ -12,7 +12,7 @@
 
     window.addEventListener('message', (event) => {
         const result = event.data;
-        if (!result || result.type !== 'lobby-rsvp' || result.requestId !== activeRequestId) {
+        if (!activeRequestId || !result || result.type !== 'lobby-rsvp' || result.requestId !== activeRequestId) {
             return;
         }
 
@@ -20,10 +20,16 @@
         submitButton.disabled = false;
 
         if (result.success) {
+            const section = form.closest('.rsvp-section');
+            const heading = section.querySelector('h2');
+            const attending = form.elements.guests.value;
             form.reset();
-            document.getElementById('rsvpGuests').value = '1';
-            status.textContent = "You're on the list. We look forward to celebrating with you!";
-            status.classList.remove('rsvp-status-error');
+            form.hidden = true;
+            heading.textContent = "You're confirmed!";
+            section.querySelector('.rsvp-subtitle').textContent = `Number attending: ${attending}. ${result.message || "You're on Lobby's guest list."}`;
+            heading.tabIndex = -1;
+            heading.focus();
+            heading.scrollIntoView({ block: 'center' });
         } else {
             status.textContent = result.message || 'We could not save your RSVP. Please try again.';
             status.classList.add('rsvp-status-error');

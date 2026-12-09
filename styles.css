@@ -1542,6 +1542,10 @@ body.christmas-page .christmas-rsvp-form {
     text-align: left;
 }
 
+body.christmas-page .christmas-rsvp-form[hidden] {
+    display: none;
+}
+
 body.christmas-page .christmas-rsvp-form .form-group {
     margin-bottom: 1rem;
 }

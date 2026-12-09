@@ -11,6 +11,8 @@ Rename the spreadsheet **Lobby Christmas RSVP** if it does not already have that
 
 ## Deploy the Apps Script
 
+For an existing deployment: update its source from `google-apps-script.js`, then choose **Deploy > Manage deployments > Edit > New version > Deploy**. Authorize the new **Send email as you** permission for MailApp when prompted. Keep the existing web app URL. The next RSVP adds the **Instagram Handle** column automatically. Emails are sent by the deployment owner's account after the RSVP is saved; if the email quota is exhausted the reservation still counts.
+
 1. Open the spreadsheet and choose **Extensions > Apps Script**.
 2. Replace the editor contents with the full contents of `google-apps-script.js`, then save.
 3. Choose **Deploy > New deployment**. Select the gear icon, then **Web app**.
@@ -20,7 +22,7 @@ Rename the spreadsheet **Lobby Christmas RSVP** if it does not already have that
 ## Connect and Test the Pages
 
 1. In `vip-rsvp.js`, replace `PASTE_DEPLOYED_WEB_APP_URL_HERE` with the deployed `/exec` URL.
-2. Publish `index.html`, `vip.html`, `styles.css`, `script.js`, `vip-rsvp.js`, `logo.png`, `snowflakes.svg`, and `christmas-market.ics`. The Apps Script source is pasted into Apps Script; it does not need to be hosted with the site.
+2. Publish `index.html`, `vip.html`, `styles.css`, `script.js`, `vip-rsvp.js`, `logo.png`, `snowflakes.svg`, `christmas-market-general.ics`, and `christmas-market.ics`. The Apps Script source is pasted into Apps Script; it does not need to be hosted with the site.
 3. Submit one test RSVP from `index.html` and confirm it appears in **General RSVPs**.
 4. Submit one test RSVP from `vip.html` and confirm it appears in **VIP RSVPs**.
 
