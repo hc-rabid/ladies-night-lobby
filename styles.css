@@ -1367,10 +1367,11 @@ body.christmas-page .christmas-subtitle {
 
 body.christmas-page .vip-marker {
     display: inline-block;
-    margin: -0.8rem 0 1rem;
+    vertical-align: middle;
     padding: 0.28rem 0.55rem;
-    border: 1px solid rgba(166, 61, 59, 0.55);
-    color: var(--holiday-cranberry);
+    border: 1px solid #a27b34;
+    background: linear-gradient(110deg, #d6af60, #f6e2aa, #d6af60);
+    color: #382908;
     font-size: 0.65rem;
     font-weight: 700;
     letter-spacing: 0.14em;
